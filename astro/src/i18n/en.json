@@ -2,11 +2,11 @@
   "meta": {
     "siteName": "MicioDev",
     "title": "Senior Full-Stack Developer — Laravel, Vue & Nuxt",
-    "description": "Freelance full-stack developer, 15+ years building and running Laravel, Vue and Nuxt applications. Remote from the Canary Islands. Available Q3 2026.",
+    "description": "Senior freelance full-stack developer, 15+ years with Laravel, Vue and Nuxt. Audits, rescue work, fractional tech lead and white-label agency support. Remote from the Canary Islands, available from January 2027.",
     "ogAlt": "MicioDev — freelance full-stack developer · Laravel · Vue · Nuxt"
   },
   "status": {
-    "available": "Available for new projects — Q3 2026",
+    "available": "Available from January 2027 · non-exclusive",
     "location": "Fuerteventura · Canary Islands"
   },
   "nav": {
@@ -24,10 +24,10 @@
       "accent": "built to last",
       "line3": "and kept running."
     },
-    "subhead": "Laravel, Vue and Nuxt — frontend, API and infrastructure, by one developer. 15+ years in, working remote from the Canary Islands.",
+    "subhead": "Laravel, Vue and Nuxt, frontend, API and infrastructure by one senior developer. Objective-based work, not hourly, remote from the Canary Islands.",
     "ctaPrimary": "View Projects",
     "ctaSecondary": "Let's Talk",
-    "availability": "Available · Q3 2026",
+    "availability": "Available · January 2027",
     "replies": "replies within 24h",
     "trustedBy": {
       "label": "Selected clients · 2018–2026",
@@ -42,30 +42,30 @@
   },
   "services": {
     "eyebrow": "§ 02 · Services",
-    "title": "What I do, in five clear lines",
-    "note": "Five services · per-project quotes",
-    "footerNote": "Not here: design from scratch · native mobile apps · WordPress",
+    "title": "Ways I can unblock your product",
+    "note": "Audit €490 · Care from €590/month · no VAT/IGIC",
+    "footerNote": "Invoicing from the Canary Islands · non-exclusive · objectives and milestones",
     "footerIndex": "↳ index · §02",
     "items": {
       "fullstack": {
-        "title": "Full-stack web development",
-        "desc": "Laravel back end, Vue or Nuxt front end — one developer across the whole stack. From the first commit to a deploy you can trust."
+        "title": "Objective-based full-stack development",
+        "desc": "Laravel, Vue and Nuxt with end-to-end ownership: frontend, APIs, database, performance and deploys. Non-exclusive collaboration from January 2027."
       },
       "api": {
-        "title": "API design & backend architecture",
-        "desc": "REST and GraphQL APIs built to be consumed: versioned, documented, tested. Data models that hold up when the product grows."
+        "title": "Fractional tech lead",
+        "desc": "Part-time technical leadership for founders and teams: roadmap, architecture, priorities, developer supervision and build, buy or refactor decisions."
       },
       "vps": {
-        "title": "VPS infrastructure & DevOps",
-        "desc": "Provisioning, deploys, monitoring and backups on your own servers. CI/CD that ships on green — not on hope."
+        "title": "DevOps, performance and AI workflows",
+        "desc": "CI/CD, servers, monitoring and performance, plus Claude Code and AI-agent workflows to speed up development and maintenance without losing control."
       },
       "consulting": {
-        "title": "Technical consulting for agencies",
-        "desc": "A senior pair of hands for scoping, estimates and architecture calls. White-label, on your timeline."
+        "title": "White-label support for agencies",
+        "desc": "Senior Laravel/Vue support behind the scenes for agencies that sell but do not want to hire: overflow, rescue, upgrades and resellable maintenance."
       },
       "review": {
-        "title": "Code review & legacy refactoring",
-        "desc": "Audits, untangling and incremental rewrites of code that has outgrown itself — without a big-bang rewrite."
+        "title": "Laravel Rescue Audit and Care",
+        "desc": "Fixed €490 audit in five working days for slow or stuck apps, then Laravel Care from €590/month for fixes, security and continuous micro-objectives."
       }
     }
   },
@@ -165,12 +165,12 @@
       "replies": "I reply within 24 hours, Monday to Friday.",
       "timezone": "Fuerteventura",
       "hours": "CET-friendly hours",
-      "available": "Available · Q3 2026"
+      "available": "Available · January 2027"
     }
   },
   "footer": {
-    "eyebrow": "Open for new projects · Q3 2026",
-    "blurb": "Senior freelance full-stack developer. Laravel · Vue · Nuxt. Remote from the Canary Islands.",
+    "eyebrow": "Open for new projects · January 2027",
+    "blurb": "Senior freelance full-stack developer. Laravel · Vue · Nuxt · Audits and fractional tech lead. Remote from the Canary Islands.",
     "colSite": {
       "title": "Site",
       "work": "Projects",

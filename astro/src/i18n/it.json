@@ -2,11 +2,11 @@
   "meta": {
     "siteName": "MicioDev",
     "title": "Sviluppatore full-stack senior — Laravel, Vue e Nuxt",
-    "description": "Sviluppatore full-stack freelance, oltre 15 anni a costruire e gestire applicazioni Laravel, Vue e Nuxt. Da remoto, dalle Isole Canarie. Disponibile dal Q3 2026.",
+    "description": "Sviluppatore full-stack freelance senior, oltre 15 anni con Laravel, Vue e Nuxt. Audit, rescue, fractional tech lead e supporto white-label per agenzie. Da remoto dalle Canarie, disponibile da gennaio 2027.",
     "ogAlt": "MicioDev — sviluppatore full-stack freelance · Laravel · Vue · Nuxt"
   },
   "status": {
-    "available": "Disponibile per nuovi progetti — Q3 2026",
+    "available": "Disponibile da gennaio 2027 · non in esclusiva",
     "location": "Fuerteventura · Isole Canarie"
   },
   "nav": {
@@ -24,10 +24,10 @@
       "accent": "fatte per durare",
       "line3": "e tenute in piedi."
     },
-    "subhead": "Laravel, Vue e Nuxt — frontend, API e infrastruttura, da un solo sviluppatore. Oltre 15 anni di esperienza, da remoto dalle Isole Canarie.",
+    "subhead": "Laravel, Vue e Nuxt, frontend, API e infrastruttura da un solo sviluppatore senior. Lavoro a obiettivi, non a tempo, da remoto dalle Isole Canarie.",
     "ctaPrimary": "Vedi i progetti",
     "ctaSecondary": "Parliamone",
-    "availability": "Disponibile · Q3 2026",
+    "availability": "Disponibile · gennaio 2027",
     "replies": "rispondo entro 24h",
     "trustedBy": {
       "label": "Clienti selezionati · 2018–2026",
@@ -42,30 +42,30 @@
   },
   "services": {
     "eyebrow": "§ 02 · Servizi",
-    "title": "Cosa faccio, in cinque righe chiare",
-    "note": "Cinque servizi · preventivo per progetto",
-    "footerNote": "Non qui: design da zero · app mobile native · WordPress",
+    "title": "Come posso aiutarti a sbloccare il prodotto",
+    "note": "Audit 490€ · Care da 590€/mese · senza IVA/IGIC",
+    "footerNote": "Fatturo dalle Canarie · collaborazione non esclusiva · obiettivi e milestone",
     "footerIndex": "↳ index · §02",
     "items": {
       "fullstack": {
-        "title": "Sviluppo web full-stack",
-        "desc": "Back end Laravel, front end Vue o Nuxt — un solo sviluppatore su tutto lo stack. Dal primo commit a un deploy di cui ti puoi fidare."
+        "title": "Sviluppo full-stack a obiettivi",
+        "desc": "Laravel, Vue e Nuxt con responsabilità end-to-end: frontend, API, database, performance e deploy. Collaborazione non esclusiva da gennaio 2027."
       },
       "api": {
-        "title": "Progettazione API e architettura backend",
-        "desc": "API REST e GraphQL pensate per essere consumate: versionate, documentate, testate. Modelli dati che reggono quando il prodotto cresce."
+        "title": "Fractional tech lead",
+        "desc": "Direzione tecnica part-time per founder e team: roadmap, architettura, priorità, supervisione sviluppatori e scelte build, buy o refactor."
       },
       "vps": {
-        "title": "Infrastruttura VPS e DevOps",
-        "desc": "Provisioning, deploy, monitoraggio e backup sui tuoi server. CI/CD che rilascia quando è tutto verde — non per scommessa."
+        "title": "DevOps, performance e AI workflow",
+        "desc": "CI/CD, server, monitoraggio e performance, più workflow con Claude Code e agenti AI per accelerare sviluppo e manutenzione senza perdere controllo."
       },
       "consulting": {
-        "title": "Consulenza tecnica per agenzie",
-        "desc": "Una mano senior per scoping, stime e scelte di architettura. White-label, sui tuoi tempi."
+        "title": "White-label per agenzie",
+        "desc": "Supporto senior Laravel/Vue dietro le quinte per agenzie che vendono ma non vogliono assumere: overflow, rescue, upgrade e manutenzione rivendibile."
       },
       "review": {
-        "title": "Code review e refactoring di codice legacy",
-        "desc": "Audit, sbrogliare il codice e riscritture incrementali di basi di codice diventate ingestibili — senza riscrivere tutto da capo."
+        "title": "Laravel Rescue Audit e Care",
+        "desc": "Audit fisso 490€ in 5 giorni lavorativi per app lente o bloccate, poi Laravel Care da 590€/mese per correzioni, sicurezza e micro-obiettivi continui."
       }
     }
   },
@@ -165,12 +165,12 @@
       "replies": "Rispondo entro 24 ore, dal lunedì al venerdì.",
       "timezone": "Fuerteventura",
       "hours": "Orari compatibili con il CET",
-      "available": "Disponibile · Q3 2026"
+      "available": "Disponibile · gennaio 2027"
     }
   },
   "footer": {
-    "eyebrow": "Aperto a nuovi progetti · Q3 2026",
-    "blurb": "Sviluppatore full-stack freelance senior. Laravel · Vue · Nuxt. Da remoto, dalle Isole Canarie.",
+    "eyebrow": "Aperto a nuovi progetti · gennaio 2027",
+    "blurb": "Sviluppatore full-stack freelance senior. Laravel · Vue · Nuxt · Audit e fractional tech lead. Da remoto, dalle Isole Canarie.",
     "colSite": {
       "title": "Sito",
       "work": "Progetti",
